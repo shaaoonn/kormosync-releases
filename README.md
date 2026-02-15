@@ -1,0 +1,1 @@
+# KormoSync Desktop Releases\n\nDownload the latest version of KormoSync Desktop App from [Releases](https://github.com/shaaoonn/kormosync-releases/releases).\n\n## About\nKormoSync is an enterprise employee management system with time tracking, screenshot monitoring, and productivity analytics.
